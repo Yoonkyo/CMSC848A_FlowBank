@@ -1,7 +1,7 @@
 """P6 final check — every number in README.md and the slides must come from results/.
 
 1. Extract all numeric tokens from README.md and from every slide (text + speaker notes) of both decks
-   (slides/FlowBank_Robustness.pptx, generated; slides/FlowBank_Robustness_new.pptx, the simplified deck).
+   (slides/FlowBank_Robustness.pptx, generated draft; slides/FlowBank_Robustness_final.pptx, the final talk deck).
 2. Each token must equal (as written) the formatted value of some entry in results/p6_numbers.json,
    or the rounded raw value at the token's precision, or be a declared structural constant
    (stage numbers, arXiv id, tau grid values, ...). Anything else is reported as UNSOURCED.
@@ -24,7 +24,7 @@ STRUCTURAL = {
     "4o", "3e-4", "1e-3", "1e-12", "16", "32", "500", "1536", "30", "50", "25", "15", "13", "14", "80",
     "81", "83", "85", "60", "65", "70",                     # axis ticks of the simplified deck's charts
 }
-DECKS = ("FlowBank_Robustness.pptx", "FlowBank_Robustness_new.pptx")
+DECKS = ("FlowBank_Robustness.pptx", "FlowBank_Robustness_final.pptx")
 PAGE_NO = re.compile(r"^0\d$")                               # zero-padded page numbers (01 ... 09)
 THOUSANDS = re.compile(r"(?<=\d),(?=\d{3}\b)")
 NUM = re.compile(r"(?<![\w.])[-+−]?\d+(?:\.\d+)?(?![\w])")

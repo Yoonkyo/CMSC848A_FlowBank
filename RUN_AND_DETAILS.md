@@ -30,12 +30,12 @@ pip install "numpy<2" torch-geometric==2.7.0 scikit-learn "pandas<2.3" PyYAML ma
 | P4 real edits (blocked, B6) | `bash experiments/p4_run_all.sh` | **yes** (≈ 5 runs × 605 queries at the shipped W2 cost, `results/p6_numbers.json` key `p4_real_cost_estimate`) | ~2 h | `results/p4/exec/*.jsonl`, `results/p4/real_*.csv` |
 | P5 interpretation | `python experiments/p5_interpret.py` | no | ~1 min (cached runs) | `results/p5/*.csv` |
 | P6 numbers / README / slides / check | `python experiments/p6_numbers.py && python experiments/p6_make_readme.py && python experiments/p6_make_slides.py && python experiments/p6_check.py` | no | ~1 min | `README.md`, `slides/`, `results/p6_*.json` |
-| P6 simplified deck | `python experiments/p6_edit_new_deck.py` | no | ~1 min | `slides/FlowBank_Robustness_new.pptx` (+ .pdf) |
+| P6 final deck | `python experiments/p6_edit_new_deck.py` | no | ~1 min | `slides/FlowBank_Robustness_final.pptx` (+ .pdf) |
 | P6 clean re-run comparison | `python experiments/p6_compare_rerun.py <clone>` | no | seconds | `results/rerun_comparison.csv`, `results/CHECKLIST.md` |
 
 `bash experiments/run_all.sh` runs every API-free phase in order, from clean.
 
-**Two decks.** `slides/FlowBank_Robustness.pptx` is generated entirely by `p6_make_slides.py`. `slides/FlowBank_Robustness_new.pptx` is the team's simpler, hand-made deck. `p6_edit_new_deck.py` applies the review fixes to the version first committed to git and takes every number from `results/p6_numbers.json`. That deck uses the Inter font. LibreOffice needs Inter to export a faithful PDF; if Inter is not installed, point `FONTCONFIG_FILE` at a config that includes it.
+**Two decks.** `slides/FlowBank_Robustness_final.pptx` (+ .pdf) is the talk: the team's simpler, hand-made deck with the review fixes applied. `p6_edit_new_deck.py` rebuilds it from the version first committed to git (as `slides/FlowBank_Robustness_new.pptx`), so it needs the repository history or `--src` with that original, and takes every number from `results/p6_numbers.json`. `slides/FlowBank_Robustness.pptx` is an earlier draft generated entirely by `p6_make_slides.py`. That deck uses the Inter font. LibreOffice needs Inter to export a faithful PDF; if Inter is not installed, point `FONTCONFIG_FILE` at a config that includes it.
 
 ## Protocol details
 
@@ -79,8 +79,8 @@ results/
   NOTES.md  BLOCKERS.md  PROGRESS.md  CHECKLIST.md  api_spend.csv  p1_reproduction.csv  p6_numbers.json
   p0/ p1/ p2/ p3/ p4/ p5/   per-phase CSV/JSON (every row tagged [original]/[reproduced]/[ours]/[ours, simulated])
   figures/                  PNG, 300 dpi
-slides/FlowBank_Robustness.pptx (+ .pdf)        generated deck
-slides/FlowBank_Robustness_new.pptx (+ .pdf)    simplified deck (team-made, fixed by p6_edit_new_deck.py)
+slides/FlowBank_Robustness_final.pptx (+ .pdf)  final talk deck (team-made, fixed by p6_edit_new_deck.py)
+slides/FlowBank_Robustness.pptx (+ .pdf)        earlier generated draft (p6_make_slides.py)
 ```
 
 No original pipeline file was modified (`git diff 77735e8 -- CuraFlow QueryMatching DiverseFlow data inference.py` is empty).

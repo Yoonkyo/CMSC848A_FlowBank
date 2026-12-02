@@ -12,6 +12,7 @@ experiments/_cache/
 experiments/_scratch/
 results/**/*.pth
 
-# not published
-slides/
+# not published: auto-generated draft deck (experiments/p6_make_slides.py) and team drafts
+slides/FlowBank_Robustness.pptx
+slides/FlowBank_Robustness.pdf
 prior_draft/

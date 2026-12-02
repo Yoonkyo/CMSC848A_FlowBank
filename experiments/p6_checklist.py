@@ -78,10 +78,10 @@ def main():
         "  - Fixed: legend/label overlaps in figures, a table overflowing the footer on slide 10, a wrong protocol tag on slide 9, and a number split from its unit in a title.",
         "- The OOXML validator (pptx skill `validate.py`) passed.",
     ]
-    nd = chk.get("decks", {}).get("FlowBank_Robustness_new.pptx")
+    nd = chk.get("decks", {}).get("FlowBank_Robustness_final.pptx")
     if nd:
         lines += [
-            f"- `slides/FlowBank_Robustness_new.pptx` (the team's simplified, hand-made deck): {nd['n_slides']} slides ({nd['n_slides'] - 1} + 1 backup). Speaker notes total {nd['notes_seconds'] // 60}:{nd['notes_seconds'] % 60:02d}.",
+            f"- `slides/FlowBank_Robustness_final.pptx` (the final talk deck: the team's simplified, hand-made deck, fixed): {nd['n_slides']} slides ({nd['n_slides'] - 1} + 1 backup). Speaker notes total {nd['notes_seconds'] // 60}:{nd['notes_seconds'] % 60:02d}.",
             "  - It was reviewed claim by claim against `results/`. The fixes are applied by `experiments/p6_edit_new_deck.py`, which rebuilds the deck from the version first committed to git and reads every number from `results/p6_numbers.json`.",
             "  - Main fixes: the chart on the hypothesis slide was drawn with flat lines in the .pptx; the backup title was wrong; the replication result was added as its own slide; noise floors and the score/routing split were added to the result slides; tags, contrast and leftover build notes were cleaned up.",
             "  - The PDF was exported with LibreOffice using the deck's Inter font; every slide was rendered and inspected; the OOXML validator passed; a second independent audit re-checked the edited deck.",

@@ -50,3 +50,8 @@
 - At the team's request, the "Our study in one picture" overview is kept as slide 2 and the replication result is its own new slide 4 (13 slides incl. 1 backup; notes total 11:40, superseding the 11:15 above).
 - Title slide: the name after the paper line was removed; the course label reads "CMSC848A COURSE PROJECT" (title slide top-left, and the bottom-left footer of every slide). Overview: PERTURB now includes queries, "portfolio" replaces "bank" in the tagline, the build-note footer was replaced.
 - An independent review (3 reviewers + adversarial verifiers) found no layout or number problems; its confirmed wording fixes (noise-floor overclaim, undefined "portfolio", repeated question, stale CHECKLIST/app.xml counts) are applied. p6_check: 0 unsourced; validator passed.
+
+## P6 — Final deck named; README points to it (done)
+- slides/FlowBank_Robustness_new.pptx/.pdf renamed to slides/FlowBank_Robustness_final.pptx/.pdf (git mv; content unchanged). p6_edit_new_deck.py still rebuilds it from the team's first commit (identical parts).
+- README (p6_make_readme.py) now links the final PDF and .pptx; p6_check / CHECKLIST / RUN_AND_DETAILS use the new name. p6_check: 0 unsourced.
+- For the public course repo the auto-generated draft deck (slides/FlowBank_Robustness.pptx/.pdf) is left out; only the final deck is published.

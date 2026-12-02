@@ -2,6 +2,8 @@
 
 **Team:** Yoonkyo Jung · Heechan Yoon · Kien Vinh Ngo. Course project on FlowBank ([arXiv 2606.11290](https://arxiv.org/abs/2606.11290), [code](https://github.com/umd-huang-lab/FlowBank); original README: [`README_original_FlowBank.md`](README_original_FlowBank.md)).
 
+**Slides:** the talk is [`slides/FlowBank_Robustness_final.pdf`](slides/FlowBank_Robustness_final.pdf) (editable [`.pptx`](slides/FlowBank_Robustness_final.pptx) with speaker notes).
+
 Every number is written by a script to `results/` (index `results/p6_numbers.json`; commands in [`RUN_AND_DETAILS.md`](RUN_AND_DETAILS.md)).
 
 **Tags:** **[orig]** shipped by the authors · **[repr]** we re-ran their code · **[ours]** new experiment · **[sim]** ours, on *simulated* data. ± = SD over seeds.

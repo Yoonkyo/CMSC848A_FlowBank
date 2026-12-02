@@ -1,9 +1,10 @@
 """P6 — apply the review fixes to the team's hand-made simplified deck.
 
-slides/FlowBank_Robustness_new.pptx was made by hand and reviewed claim by claim against results/.
-This script rebuilds the fixed deck from the version first committed to git, so it is rerunnable:
+The team made the simplified deck by hand (first committed as slides/FlowBank_Robustness_new.pptx) and it
+was reviewed claim by claim against results/. This script rebuilds the final talk deck from that first
+commit, so it is rerunnable (it needs this repository's git history, or --src with the team's original):
 
-    python experiments/p6_edit_new_deck.py      # -> slides/FlowBank_Robustness_new.pptx and .pdf
+    python experiments/p6_edit_new_deck.py      # -> slides/FlowBank_Robustness_final.pptx and .pdf
 
 Fixes: hypothesis chart drawn as flat lines in the .pptx; wrong backup title; replication result
 missing (added as a new slide after the paper slide; the team's overview slide is kept as slide 2);
@@ -31,7 +32,8 @@ from pptx.oxml.ns import qn
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import REPO, RESULTS  # noqa: E402
 
-DECK = os.path.join(REPO, "slides", "FlowBank_Robustness_new.pptx")
+DECK = os.path.join(REPO, "slides", "FlowBank_Robustness_final.pptx")
+ORIG_REL = "slides/FlowBank_Robustness_new.pptx"    # the team's hand-made deck, as first committed
 N = json.load(open(os.path.join(RESULTS, "p6_numbers.json")))
 EMU = 914400
 
@@ -761,10 +763,10 @@ def edit(prs):
 
 def git_original():
     """The deck as first committed (the team's hand-made version)."""
-    rel = os.path.relpath(DECK, REPO)
+    rel = ORIG_REL
     shas = subprocess.run(["git", "log", "--diff-filter=A", "--format=%H", "--", rel], cwd=REPO,
                           capture_output=True, text=True, check=True).stdout.split()
-    assert shas, "original deck not found in git history"
+    assert shas, "original deck not found in git history: pass --src <team's original .pptx>"
     data = subprocess.run(["git", "show", f"{shas[-1]}:{rel}"], cwd=REPO, capture_output=True, check=True).stdout
     tmp = tempfile.NamedTemporaryFile(suffix=".pptx", delete=False)
     tmp.write(data)
