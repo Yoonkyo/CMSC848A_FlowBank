@@ -1,0 +1,7 @@
+k,coverage,coverage_pct_of_ceiling,abs_gain,rel_gain_vs_prev,meets_tau_0.96,margin_vs_tau_0.96_pp,best_combo,pool_ceiling,one_query_pp,provenance
+1,0.6218,71.839,,,False,-20.9124,Flow_29,0.865546218487395,0.8403,[original]
+2,0.7395,85.437,0.1177,0.189289,False,-9.1424,Flow_11; Flow_21,0.865546218487395,0.8403,[original]
+3,0.7815,90.29,0.042,0.056795,False,-4.9424,Flow_1; Flow_3; Flow_22,0.865546218487395,0.8403,[original]
+4,0.8151,94.172,0.0336,0.042994,False,-1.5824,Flow_12; Flow_21; Flow_27; Flow_30,0.865546218487395,0.8403,[original]
+5,0.8319,96.113,0.0168,0.020611,True,0.0976,Flow_1; Flow_12; Flow_21; Flow_27; Flow_30,0.865546218487395,0.8403,[original]
+6,0.8459,97.73,0.014,0.016829,True,1.4976,Flow_12; Flow_21; Flow_24; Flow_27; Flow_30; ScoreFlow,0.865546218487395,0.8403,[original]

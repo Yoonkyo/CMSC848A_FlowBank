@@ -1,0 +1,231 @@
+{
+  "stage2_mechanisms": [
+    {
+      "group": "k* changes",
+      "n_flips": 340,
+      "frac_of_all": 0.0922,
+      "n_on_queries_no_workflow_solves": 280,
+      "frac_on_unsolved": 0.8235,
+      "n_new_portfolio_is_a_baseline_k5_tie": "",
+      "frac_tie_reorder": "",
+      "n_up": 340,
+      "n_down": 0,
+      "median_n_solvers": 0.0,
+      "provenance": "[ours]"
+    },
+    {
+      "group": "members change, same k*",
+      "n_flips": 757,
+      "frac_of_all": 0.2052,
+      "n_on_queries_no_workflow_solves": 84,
+      "frac_on_unsolved": 0.111,
+      "n_new_portfolio_is_a_baseline_k5_tie": 539,
+      "frac_tie_reorder": 0.712,
+      "n_up": 421,
+      "n_down": 336,
+      "median_n_solvers": 13.0,
+      "provenance": "[ours]"
+    },
+    {
+      "group": "no change",
+      "n_flips": 2592,
+      "frac_of_all": 0.7026,
+      "n_on_queries_no_workflow_solves": 70,
+      "frac_on_unsolved": 0.027,
+      "n_new_portfolio_is_a_baseline_k5_tie": "",
+      "frac_tie_reorder": "",
+      "n_up": 718,
+      "n_down": 1874,
+      "median_n_solvers": 26.0,
+      "provenance": "[ours]"
+    }
+  ],
+  "stage3_explain": [
+    {
+      "condition": "degrade_uniform10",
+      "n_train_cells_changed": 10,
+      "n_test_cells_changed": 28,
+      "moved_rate_all": 0.286,
+      "moved_rate_test_cell_changed": 0.3786,
+      "moved_rate_test_cell_same": 0.2803,
+      "moved_rate_high_sim_to_changed_train": 0.2436,
+      "moved_rate_low_sim_to_changed_train": 0.3284,
+      "spearman_moved_vs_sim": -0.1648,
+      "provenance": "[ours, simulated]"
+    },
+    {
+      "condition": "degrade_numtheory50",
+      "n_train_cells_changed": 13,
+      "n_test_cells_changed": 47,
+      "moved_rate_all": 0.3206,
+      "moved_rate_test_cell_changed": 0.3021,
+      "moved_rate_test_cell_same": 0.3226,
+      "moved_rate_high_sim_to_changed_train": 0.2782,
+      "moved_rate_low_sim_to_changed_train": 0.363,
+      "spearman_moved_vs_sim": -0.1277,
+      "provenance": "[ours, simulated]"
+    },
+    {
+      "condition": "improve_precalc50",
+      "n_train_cells_changed": 11,
+      "n_test_cells_changed": 31,
+      "moved_rate_all": 0.3189,
+      "moved_rate_test_cell_changed": 0.5806,
+      "moved_rate_test_cell_same": 0.3011,
+      "moved_rate_high_sim_to_changed_train": 0.4354,
+      "moved_rate_low_sim_to_changed_train": 0.2025,
+      "spearman_moved_vs_sim": 0.2941,
+      "provenance": "[ours, simulated]"
+    },
+    {
+      "condition": "noise_r1",
+      "n_train_cells_changed": 3,
+      "n_test_cells_changed": 12,
+      "moved_rate_all": 0.1757,
+      "moved_rate_test_cell_changed": 0.2333,
+      "moved_rate_test_cell_same": 0.1743,
+      "moved_rate_high_sim_to_changed_train": 0.1646,
+      "moved_rate_low_sim_to_changed_train": 0.1868,
+      "spearman_moved_vs_sim": -0.1334,
+      "provenance": "[ours, simulated]"
+    },
+    {
+      "condition": "noise_r2",
+      "n_train_cells_changed": 6,
+      "n_test_cells_changed": 12,
+      "moved_rate_all": 0.1922,
+      "moved_rate_test_cell_changed": 0.3,
+      "moved_rate_test_cell_same": 0.1895,
+      "moved_rate_high_sim_to_changed_train": 0.1959,
+      "moved_rate_low_sim_to_changed_train": 0.1885,
+      "spearman_moved_vs_sim": -0.0306,
+      "provenance": "[ours, simulated]"
+    },
+    {
+      "condition": "noise_r3",
+      "n_train_cells_changed": 1,
+      "n_test_cells_changed": 12,
+      "moved_rate_all": 0.151,
+      "moved_rate_test_cell_changed": 0.2333,
+      "moved_rate_test_cell_same": 0.1489,
+      "moved_rate_high_sim_to_changed_train": 0.1745,
+      "moved_rate_low_sim_to_changed_train": 0.1276,
+      "spearman_moved_vs_sim": 0.0691,
+      "provenance": "[ours, simulated]"
+    }
+  ],
+  "verdicts": [
+    {
+      "stage": "2",
+      "effect": "k* (= 5 at tau=0.96)",
+      "magnitude": "340/3689 single score flips change it; 0/119 query removals; 0/31 candidate removals",
+      "noise_floor": "re-executing the pool changes it in 0.99 (homogeneous) / 0.42 (difficulty-weighted) of draws",
+      "verdict": "NOT IDENTIFIABLE: the 0.12-query margin is smaller than one flipped score; mechanism = ceiling inflation",
+      "provenance": "[ours]"
+    },
+    {
+      "stage": "2",
+      "effect": "portfolio membership (6 exactly tied optima at k=5)",
+      "magnitude": "1097/3689 single score flips change members",
+      "noise_floor": "re-executing the pool changes members in 1.00 of draws; re-executing only W2 in 0.46",
+      "verdict": "NOT IDENTIFIABLE: decided among exactly tied optima",
+      "provenance": "[ours]"
+    },
+    {
+      "stage": "2",
+      "effect": "drop one shipped member (F12/F21/F27/F30)",
+      "magnitude": "Jaccard 0.11 vs baseline, k* unchanged",
+      "noise_floor": "mean Jaccard after pool re-execution 0.23",
+      "verdict": "REAL but tie-driven: the replacement is another exactly tied optimum",
+      "provenance": "[ours]"
+    },
+    {
+      "stage": "3",
+      "effect": "checkpoint picked on test (authors) vs no selection (last epoch)",
+      "magnitude": "+0.86 pp test accuracy",
+      "noise_floor": "SE of difference 0.16 pp (10 seeds each)",
+      "verdict": "REAL",
+      "provenance": "[ours]/[reproduced]"
+    },
+    {
+      "stage": "3",
+      "effect": "checkpoint picked on 24 val queries vs no selection (last epoch)",
+      "magnitude": "-4.61 pp test accuracy",
+      "noise_floor": "SE of difference 0.53 pp (10 seeds each)",
+      "verdict": "REAL",
+      "provenance": "[ours]/[reproduced]"
+    },
+    {
+      "stage": "3",
+      "effect": "retraining seed (no selection)",
+      "magnitude": "test acc sd 0.28 pp; per-query agreement 0.85",
+      "noise_floor": "(this IS the selection noise floor)",
+      "verdict": "noise floor",
+      "provenance": "[ours]"
+    },
+    {
+      "stage": "3 (+2)",
+      "effect": "simulated edit: cost_down25",
+      "magnitude": "\u0394acc -0.41 pp (\u00b10.38); score effect +0.00, routing effect -0.41; re-routed 0.08; W2 share 0.24->0.23; Stage 2: k* 5, members changed False",
+      "noise_floor": "noise means |\u0394acc| <= 0.45; per-seed noise \u0394acc -0.82..+1.03; per-seed noise re-routed 0.08..0.28",
+      "verdict": "accuracy: WITHIN NOISE; routing: WITHIN NOISE",
+      "provenance": "[ours, simulated]"
+    },
+    {
+      "stage": "3 (+2)",
+      "effect": "simulated edit: degrade_uniform10",
+      "magnitude": "\u0394acc -2.80 pp (\u00b10.59); score effect -1.11, routing effect -1.69; re-routed 0.29; W2 share 0.24->0.30; Stage 2: k* 5, members changed True",
+      "noise_floor": "noise means |\u0394acc| <= 0.45; per-seed noise \u0394acc -0.82..+1.03; per-seed noise re-routed 0.08..0.28",
+      "verdict": "accuracy: REAL; routing: REAL",
+      "provenance": "[ours, simulated]"
+    },
+    {
+      "stage": "3 (+2)",
+      "effect": "simulated edit: degrade_numtheory50",
+      "magnitude": "\u0394acc -2.88 pp (\u00b10.64); score effect -2.26, routing effect -0.62; re-routed 0.32; W2 share 0.24->0.32; Stage 2: k* 5, members changed True",
+      "noise_floor": "noise means |\u0394acc| <= 0.45; per-seed noise \u0394acc -0.82..+1.03; per-seed noise re-routed 0.08..0.28",
+      "verdict": "accuracy: REAL; routing: REAL",
+      "provenance": "[ours, simulated]"
+    },
+    {
+      "stage": "3 (+2)",
+      "effect": "simulated edit: improve_precalc50",
+      "magnitude": "\u0394acc +5.19 pp (\u00b10.24); score effect +1.89, routing effect +3.29; re-routed 0.32; W2 share 0.24->0.43; Stage 2: k* 4, members changed True",
+      "noise_floor": "noise means |\u0394acc| <= 0.45; per-seed noise \u0394acc -0.82..+1.03; per-seed noise re-routed 0.08..0.28",
+      "verdict": "accuracy: REAL; routing: REAL",
+      "provenance": "[ours, simulated]"
+    },
+    {
+      "stage": "3 (+2)",
+      "effect": "simulated edit: desc_swap_w4",
+      "magnitude": "\u0394acc -0.86 pp (\u00b10.64); score effect +0.00, routing effect -0.86; re-routed 0.41; W2 share 0.24->0.30; Stage 2: k* 5, members changed False",
+      "noise_floor": "noise means |\u0394acc| <= 0.45; per-seed noise \u0394acc -0.82..+1.03; per-seed noise re-routed 0.08..0.28",
+      "verdict": "accuracy: REAL; routing: REAL",
+      "provenance": "[ours, simulated]"
+    },
+    {
+      "stage": "3 (+2)",
+      "effect": "simulated edit: desc_zero",
+      "magnitude": "\u0394acc +0.04 pp (\u00b10.41); score effect +0.00, routing effect +0.04; re-routed 0.13; W2 share 0.24->0.27; Stage 2: k* 5, members changed False",
+      "noise_floor": "noise means |\u0394acc| <= 0.45; per-seed noise \u0394acc -0.82..+1.03; per-seed noise re-routed 0.08..0.28",
+      "verdict": "accuracy: WITHIN NOISE; routing: WITHIN NOISE",
+      "provenance": "[ours, simulated]"
+    },
+    {
+      "stage": "3 (+2)",
+      "effect": "simulated edit: desc_random",
+      "magnitude": "\u0394acc -0.21 pp (\u00b10.00); score effect +0.00, routing effect -0.21; re-routed 0.12; W2 share 0.24->0.27; Stage 2: k* 5, members changed False",
+      "noise_floor": "noise means |\u0394acc| <= 0.45; per-seed noise \u0394acc -0.82..+1.03; per-seed noise re-routed 0.08..0.28",
+      "verdict": "accuracy: WITHIN NOISE; routing: WITHIN NOISE",
+      "provenance": "[ours, simulated]"
+    },
+    {
+      "stage": "3 (+2)",
+      "effect": "simulated edit: desc_permute",
+      "magnitude": "\u0394acc -0.21 pp (\u00b10.48); score effect +0.00, routing effect -0.21; re-routed 0.10; W2 share 0.24->0.22; Stage 2: k* 5, members changed False",
+      "noise_floor": "noise means |\u0394acc| <= 0.45; per-seed noise \u0394acc -0.82..+1.03; per-seed noise re-routed 0.08..0.28",
+      "verdict": "accuracy: WITHIN NOISE; routing: WITHIN NOISE",
+      "provenance": "[ours, simulated]"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+condition,n_train_cells_changed,n_test_cells_changed,moved_rate_all,moved_rate_test_cell_changed,moved_rate_test_cell_same,moved_rate_high_sim_to_changed_train,moved_rate_low_sim_to_changed_train,spearman_moved_vs_sim,provenance
+degrade_uniform10,10,28,0.286,0.3786,0.2803,0.2436,0.3284,-0.1648,"[ours, simulated]"
+degrade_numtheory50,13,47,0.3206,0.3021,0.3226,0.2782,0.363,-0.1277,"[ours, simulated]"
+improve_precalc50,11,31,0.3189,0.5806,0.3011,0.4354,0.2025,0.2941,"[ours, simulated]"
+noise_r1,3,12,0.1757,0.2333,0.1743,0.1646,0.1868,-0.1334,"[ours, simulated]"
+noise_r2,6,12,0.1922,0.3,0.1895,0.1959,0.1885,-0.0306,"[ours, simulated]"
+noise_r3,1,12,0.151,0.2333,0.1489,0.1745,0.1276,0.0691,"[ours, simulated]"

@@ -1,0 +1,57 @@
+file,metric,committed_run,clean_rerun,abs_diff
+p2/summary.json,k_star,5,5,0
+p2/summary.json,margin_pp,0.10084033613445564,0.10084033613445564,0.0
+p2/summary.json,cell_flips_frac_kstar_changed,0.09216589861751152,0.09216589861751152,0.0
+p2/summary.json,cell_flips_frac_membership_changed,0.2973705611276769,0.2973705611276769,0.0
+p3/summary.json,authors_protocol.test_acc_mean,0.681687,0.681687,0.0
+p3/summary.json,authors_protocol.test_acc_std,0.005405,0.004343,0.0010620000000000004
+p3/summary.json,no_selection_final_epoch.test_acc_mean,0.67284,0.673045,0.00020500000000001073
+p3/summary.json,no_selection_final_epoch.test_acc_std,0.004228,0.00282,0.001408
+p3/summary.json,no_selection_final_epoch.pairwise_agreement_mean,0.8463,0.8519,0.005599999999999938
+p3/summary.json,val_protocol.test_acc_mean,0.622222,0.626955,0.004732999999999987
+p3/summary.json,val_protocol.test_acc_std,0.014524,0.016605,0.0020810000000000013
+p3/summary.json,retrain_shipped_seed.test_acc_checkpoint_on_test,0.6934156378600823,0.6934156378600823,0.0
+p3/summary.json,hp_selected_on_val,lr1e-03_emb32_cw0.1,lr1e-03_emb16_cw0.1,changed
+p4/sim_summary.csv,noise_r1:delta_acc_mean_pp,0.1646,-0.1235,0.2881
+p4/sim_summary.csv,noise_r1:frac_moved_mean,0.1765,0.1757,0.0007999999999999952
+p4/sim_summary.csv,noise_r1:w2_share_cond,0.2827,0.2856,0.0029000000000000137
+p4/sim_summary.csv,noise_r2:delta_acc_mean_pp,0.4938,0.4527,0.041100000000000025
+p4/sim_summary.csv,noise_r2:frac_moved_mean,0.1971,0.1922,0.004899999999999988
+p4/sim_summary.csv,noise_r2:w2_share_cond,0.2868,0.2909,0.0040999999999999925
+p4/sim_summary.csv,noise_r3:delta_acc_mean_pp,-0.2058,-0.2881,0.08230000000000001
+p4/sim_summary.csv,noise_r3:frac_moved_mean,0.1498,0.151,0.0012000000000000066
+p4/sim_summary.csv,noise_r3:w2_share_cond,0.2922,0.2918,0.00040000000000001146
+p4/sim_summary.csv,cost_down25:delta_acc_mean_pp,-0.0412,-0.4115,0.37029999999999996
+p4/sim_summary.csv,cost_down25:frac_moved_mean,0.07,0.0765,0.006499999999999992
+p4/sim_summary.csv,cost_down25:w2_share_cond,0.2255,0.23,0.004500000000000004
+p4/sim_summary.csv,degrade_uniform10:delta_acc_mean_pp,-3.0453,-2.7984,0.24690000000000012
+p4/sim_summary.csv,degrade_uniform10:frac_moved_mean,0.2831,0.286,0.002899999999999958
+p4/sim_summary.csv,degrade_uniform10:w2_share_cond,0.3189,0.3016,0.017300000000000038
+p4/sim_summary.csv,degrade_numtheory50:delta_acc_mean_pp,-3.0864,-2.8807,0.20569999999999977
+p4/sim_summary.csv,degrade_numtheory50:frac_moved_mean,0.3403,0.3206,0.019699999999999995
+p4/sim_summary.csv,degrade_numtheory50:w2_share_cond,0.3267,0.3177,0.009000000000000008
+p4/sim_summary.csv,improve_precalc50:delta_acc_mean_pp,5.3498,5.1852,0.16460000000000008
+p4/sim_summary.csv,improve_precalc50:frac_moved_mean,0.3226,0.3189,0.003699999999999981
+p4/sim_summary.csv,improve_precalc50:w2_share_cond,0.4296,0.43,0.00040000000000001146
+p4/sim_summary.csv,desc_swap_w4:delta_acc_mean_pp,-0.7819,-0.8642,0.08229999999999993
+p4/sim_summary.csv,desc_swap_w4:frac_moved_mean,0.4148,0.4074,0.007400000000000018
+p4/sim_summary.csv,desc_swap_w4:w2_share_cond,0.3025,0.3049,0.0024000000000000132
+p4/sim_summary.csv,desc_zero:delta_acc_mean_pp,0.535,0.0412,0.4938
+p4/sim_summary.csv,desc_zero:frac_moved_mean,0.1416,0.1325,0.009099999999999997
+p4/sim_summary.csv,desc_zero:w2_share_cond,0.2741,0.272,0.0020999999999999908
+p4/sim_summary.csv,desc_random:delta_acc_mean_pp,0.0823,-0.2058,0.2881
+p4/sim_summary.csv,desc_random:frac_moved_mean,0.1185,0.1156,0.0029
+p4/sim_summary.csv,desc_random:w2_share_cond,0.2745,0.2679,0.006599999999999995
+p4/sim_summary.csv,desc_permute:delta_acc_mean_pp,-0.1235,-0.2058,0.08230000000000001
+p4/sim_summary.csv,desc_permute:frac_moved_mean,0.1008,0.1008,0.0
+p4/sim_summary.csv,desc_permute:w2_share_cond,0.2086,0.2165,0.00789999999999999
+p4/stage2_reexec_summary.csv,homogeneous p=0.01:frac_kstar_changed,0.86,0.8667,0.006700000000000039
+p4/stage2_reexec_summary.csv,homogeneous p=0.0260 (AMC fixed-graph mean):frac_kstar_changed,0.985,0.9867,0.0017000000000000348
+p4/stage2_reexec_summary.csv,homogeneous p=0.05:frac_kstar_changed,0.98,0.9867,0.006700000000000039
+p4/stage2_reexec_summary.csv,"difficulty-weighted, mean p=0.0260 (AMC profile shape):frac_kstar_changed",0.44,0.42,0.020000000000000018
+p4/stage2_reexec_summary.csv,"only Flow_21 (=W2) re-executed, p=0.0260:frac_kstar_changed",0.005,0.0133,0.008299999999999998
+p4/stage2_reexec_summary.csv,homogeneous p=0.01:frac_membership_changed,0.995,0.9967,0.0017000000000000348
+p4/stage2_reexec_summary.csv,homogeneous p=0.0260 (AMC fixed-graph mean):frac_membership_changed,1.0,1.0,0.0
+p4/stage2_reexec_summary.csv,homogeneous p=0.05:frac_membership_changed,1.0,1.0,0.0
+p4/stage2_reexec_summary.csv,"difficulty-weighted, mean p=0.0260 (AMC profile shape):frac_membership_changed",1.0,1.0,0.0
+p4/stage2_reexec_summary.csv,"only Flow_21 (=W2) re-executed, p=0.0260:frac_membership_changed",0.49,0.4567,0.033299999999999996

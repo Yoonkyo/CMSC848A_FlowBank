@@ -1,0 +1,68 @@
+file,status,detail,max_abs_diff
+p1_reproduction.csv,IDENTICAL,,0.0
+p6_numbers.json,DIFFERENT,252 values differ (e.g. .authors_protocol_acc_std.value),100
+rerun_key_metrics.csv,MISSING IN RERUN,,
+p3/agreement.csv,DIFFERENT,shape/header differ (9 vs 8 rows),
+p3/baselines.csv,IDENTICAL,,0.0
+p3/hparam_selection.csv,DIFFERENT,21 cells differ,306.0
+p3/per_type.csv,DIFFERENT,shape/header differ (245 vs 205 rows),
+p3/predictions.csv,DIFFERENT,shape/header differ (29647 vs 24787 rows),
+p3/runs.csv,DIFFERENT,shape/header differ (62 vs 52 rows),
+p3/split.csv,IDENTICAL,,0.0
+p3/summary.json,DIFFERENT,81 values differ (e.g. .hp_selected_on_val),0.9938
+p5/cost_normalization_check.csv,IDENTICAL,,0.0
+p5/stage2_mechanisms.csv,IDENTICAL,,0.0
+p5/stage2_types.csv,IDENTICAL,,0.0
+p5/stage3_explain.csv,DIFFERENT,33 cells differ,0.030400000000000038
+p5/stage3_types.csv,DIFFERENT,125 cells differ,0.1693
+p5/summary.json,DIFFERENT,58 values differ (e.g. .stage3_explain[0].moved_rate_all),0.030400000000000038
+p5/verdicts.csv,DIFFERENT,25 cells differ,0.0
+figures/p2_bootstrap_inclusion.png,IDENTICAL,,0.0
+figures/p2_cell_flips.png,IDENTICAL,,0.0
+figures/p2_coverage_curve.png,IDENTICAL,,0.0
+figures/p2_loo.png,IDENTICAL,,0.0
+figures/p3_noise_floor.png,DIFFERENT,1.229% pixels differ,0.012287191408204284
+figures/p4_exec_noise.png,DIFFERENT,0.300% pixels differ,0.00300279685449507
+figures/p4_sim_edits.png,DIFFERENT,5.386% pixels differ,0.05386161276917522
+figures/p4_type_shift.png,DIFFERENT,5.086% pixels differ,0.05086315090672091
+p2/baseline_curve.csv,IDENTICAL,,0.0
+p2/baseline_ties.csv,IDENTICAL,,0.0
+p2/bootstrap_draws.csv,IDENTICAL,,0.0
+p2/bootstrap_inclusion.csv,IDENTICAL,,0.0
+p2/loo.csv,IDENTICAL,,0.0
+p2/single_cell_flips.csv,IDENTICAL,,0.0
+p2/single_query.csv,IDENTICAL,,0.0
+p2/summary.json,DIFFERENT,1 values differ (e.g. .runtime_s),23.800000000000004
+p2/tau_sweep.csv,IDENTICAL,,0.0
+p2/uniqueness.csv,IDENTICAL,,0.0
+p2/verify_against_curaflow.csv,IDENTICAL,,0.0
+p0/curaflow_reference_gains.csv,IDENTICAL,,0.0
+p0/portfolio_mapping.csv,IDENTICAL,,0.0
+p0/problem_type_counts.csv,IDENTICAL,,0.0
+p0/query_types.csv,IDENTICAL,,0.0
+p0/shipped_checkpoint_selection.csv,IDENTICAL,,0.0
+p0/shipped_split_summary.csv,IDENTICAL,,0.0
+p1/paper_table1.csv,IDENTICAL,,0.0
+p1/curaflow_math/k_coverage.csv,IDENTICAL,,0.0
+p1/curaflow_math/k_coverage.png,IDENTICAL,,0.0
+p1/curaflow_math/k_coverage_meta.json,IDENTICAL,,0.0
+p1/inference/amc/test_predictions.json,IDENTICAL,,0.0
+p1/inference/mbpp/test_predictions.json,IDENTICAL,,0.0
+p1/inference/drop/test_predictions.json,IDENTICAL,,0.0
+p1/inference/math/test_predictions.json,IDENTICAL,,0.0
+p4/exec_noise_by_difficulty.csv,IDENTICAL,,0.0
+p4/exec_noise_rates.csv,IDENTICAL,,0.0
+p4/sim_conditions.csv,IDENTICAL,,0.0
+p4/sim_per_type.csv,DIFFERENT,468 cells differ,0.1388888888888889
+p4/sim_runs.csv,DIFFERENT,556 cells differ,0.16666666666666666
+p4/sim_stage2.csv,IDENTICAL,,0.0
+p4/sim_summary.csv,DIFFERENT,114 cells differ,0.6104
+p4/sim_transitions.csv,DIFFERENT,158 cells differ,25.0
+p4/sim_val_per_type.csv,DIFFERENT,369 cells differ,1.0
+p4/sim_val_runs.csv,DIFFERENT,517 cells differ,1.0
+p4/sim_val_summary.csv,DIFFERENT,122 cells differ,4.0712
+p4/sim_val_transitions.csv,DIFFERENT,139 cells differ,1399.0
+p4/stage2_reexec_draws.csv,DIFFERENT,shape/header differ (1001 vs 1501 rows),
+p4/stage2_reexec_summary.csv,DIFFERENT,31 cells differ,100.0
+README.md,DIFFERENT,,
+slides text + notes,DIFFERENT,8 text frames differ,

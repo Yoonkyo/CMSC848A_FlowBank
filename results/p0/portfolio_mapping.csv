@@ -1,0 +1,5 @@
+workflow,pool_label,train_score_agreement,next_best_pool_label,next_best_agreement,train_acc,test_acc,train_mean_cost_usd,test_mean_cost_usd,description_first_sentence,provenance
+W1,Flow_12,1.0,Flow_1,0.8403,0.605042,0.615226,0.0039095,0.0025705,"Three-stage pipeline combining code generation, solution refinement, and ensemble voting",[original]
+W2,Flow_21,1.0,Flow_28,0.8403,0.579832,0.646091,0.0030704,0.0029655,"Five-stage ensemble combining role-based argumentation, majority voting, and code verification",[original]
+W3,Flow_27,1.0,Flow_25,0.8235,0.588235,0.617284,0.0011294,0.0011077,"Three-step workflow combining dynamic prompting, code verification, and solution ensemble",[original]
+W4,Flow_30,1.0,Flow_14,0.8908,0.605042,0.639918,0.0014784,0.00149,Linear verification pipeline with optional code validation,[original]

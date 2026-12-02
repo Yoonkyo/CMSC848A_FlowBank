@@ -1,0 +1,17 @@
+# secrets — never commit API keys (read OPENAI_API_KEY from env)
+.env
+.env.*
+**/config/config.yaml
+*.key
+# caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# large / regenerable scratch
+experiments/_cache/
+experiments/_scratch/
+results/**/*.pth
+
+# not published
+slides/
+prior_draft/

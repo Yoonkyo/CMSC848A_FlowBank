@@ -1,0 +1,11 @@
+tau,cutoff,k_star,coverage,margin_pp,margin_in_queries,n_ties_at_kstar,members,jaccard_vs_tau096,equals_shipped_k4,provenance
+0.9,0.778992,3,0.781513,0.2521,0.3,16,Flow_1; Flow_3; Flow_22,0.1429,False,[ours]
+0.91,0.787647,4,0.815126,2.7479,3.27,1,Flow_12; Flow_21; Flow_27; Flow_30,0.8,True,[ours]
+0.92,0.796303,4,0.815126,1.8824,2.24,1,Flow_12; Flow_21; Flow_27; Flow_30,0.8,True,[ours]
+0.93,0.804958,4,0.815126,1.0168,1.21,1,Flow_12; Flow_21; Flow_27; Flow_30,0.8,True,[ours]
+0.94,0.813613,4,0.815126,0.1513,0.18,1,Flow_12; Flow_21; Flow_27; Flow_30,0.8,True,[ours]
+0.95,0.822269,5,0.831933,0.9664,1.15,5,Flow_1; Flow_12; Flow_21; Flow_27; Flow_30,1.0,False,[ours]
+0.96,0.830924,5,0.831933,0.1008,0.12,5,Flow_1; Flow_12; Flow_21; Flow_27; Flow_30,1.0,False,[ours]
+0.97,0.83958,6,0.845938,0.6359,0.7567,2,Flow_12; Flow_21; Flow_24; Flow_27; Flow_30; ScoreFlow,0.5714,False,[ours]
+0.98,0.848235,7,0.854342,0.6106,0.7267,4,Flow_12; Flow_21; Flow_24; Flow_27; Flow_29; Flow_30; ScoreFlow,0.5,False,[ours]
+0.99,0.856891,8,0.862745,0.5854,0.6967,0,Flow_1; Flow_7; Flow_13; Flow_21; Flow_27; Flow_29; Flow_30; ScoreFlow,0.4444,False,[ours]

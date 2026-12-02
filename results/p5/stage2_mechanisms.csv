@@ -1,0 +1,4 @@
+group,n_flips,frac_of_all,n_on_queries_no_workflow_solves,frac_on_unsolved,n_new_portfolio_is_a_baseline_k5_tie,frac_tie_reorder,n_up,n_down,median_n_solvers,provenance
+k* changes,340,0.0922,280,0.8235,,,340,0,0.0,[ours]
+"members change, same k*",757,0.2052,84,0.111,539,0.712,421,336,13.0,[ours]
+no change,2592,0.7026,70,0.027,,,718,1874,26.0,[ours]

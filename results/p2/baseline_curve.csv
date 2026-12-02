@@ -1,0 +1,10 @@
+k,coverage,coverage_queries,pct_of_ceiling,margin_vs_tau096_pp,n_ties,tie_break_corr,members,is_shipped_k4,provenance
+1,0.621849,74.0,71.8447,-20.9076,0,0.0,Flow_29,False,[ours]
+2,0.739496,88.0,85.4369,-9.1429,3,0.344638,Flow_11; Flow_21,False,[ours]
+3,0.781513,93.0,90.2913,-4.9412,16,0.433508,Flow_1; Flow_3; Flow_22,False,[ours]
+4,0.815126,97.0,94.1748,-1.5798,1,0.515417,Flow_12; Flow_21; Flow_27; Flow_30,True,[ours]
+5,0.831933,99.0,96.1165,0.1008,5,0.542663,Flow_1; Flow_12; Flow_21; Flow_27; Flow_30,False,[ours]
+6,0.845938,100.6667,97.7346,1.5014,2,0.549806,Flow_12; Flow_21; Flow_24; Flow_27; Flow_30; ScoreFlow,False,[ours]
+7,0.854342,101.6667,98.7055,2.3417,4,0.553573,Flow_12; Flow_21; Flow_24; Flow_27; Flow_29; Flow_30; ScoreFlow,False,[ours]
+8,0.862745,102.6667,99.6764,3.1821,0,0.573608,Flow_1; Flow_7; Flow_13; Flow_21; Flow_27; Flow_29; Flow_30; ScoreFlow,False,[ours]
+9,0.865546,103.0,100.0,3.4622,15,0.566064,Flow_1; Flow_3; Flow_7; Flow_13; Flow_21; Flow_26; Flow_27; Flow_29; ScoreFlow,False,[ours]

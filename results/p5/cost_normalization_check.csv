@@ -1,0 +1,5 @@
+condition,workflow,mean_cost_usd_before,mean_cost_usd_after,mean_norm_cost_before,mean_norm_cost_after,rel_change_norm_cost,global_max_before,global_max_after,provenance
+cost_down25,W1,0.00283386,0.00283386,0.06321,0.0765,0.2104,W2 q34 $0.04483,W1 q41 $0.03704,"[ours, simulated]"
+cost_down25,W2,0.00298613,0.0022396,0.0666,0.06046,-0.0922,W2 q34 $0.04483,W1 q41 $0.03704,"[ours, simulated]"
+cost_down25,W3,0.00111198,0.00111198,0.0248,0.03002,0.2104,W2 q34 $0.04483,W1 q41 $0.03704,"[ours, simulated]"
+cost_down25,W4,0.00148768,0.00148768,0.03318,0.04016,0.2104,W2 q34 $0.04483,W1 q41 $0.03704,"[ours, simulated]"

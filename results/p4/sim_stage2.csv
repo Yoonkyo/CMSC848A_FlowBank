@@ -1,0 +1,12 @@
+condition,k_star,delta_k_star,members,jaccard_vs_baseline,membership_changed,flow21_in_portfolio,k4_members,k4_changed,coverage,ceiling,margin_pp,flow21_train_acc,provenance
+noise_r1,5,0,Flow_1; Flow_12; Flow_21; Flow_27; Flow_30,1.0,False,True,Flow_12; Flow_21; Flow_27; Flow_30,False,0.840336,0.871148,0.4034,0.571429,"[ours, simulated]"
+noise_r2,5,0,Flow_1; Flow_12; Flow_15; Flow_21; Flow_27,0.6667,True,True,Flow_12; Flow_15; Flow_21; Flow_27,True,0.831933,0.865546,0.1008,0.563025,"[ours, simulated]"
+noise_r3,5,0,Flow_1; Flow_12; Flow_21; Flow_27; Flow_30,1.0,False,True,Flow_12; Flow_21; Flow_27; Flow_30,False,0.840336,0.87395,0.1345,0.588235,"[ours, simulated]"
+cost_down25,5,0,Flow_1; Flow_12; Flow_21; Flow_27; Flow_30,1.0,False,True,Flow_12; Flow_21; Flow_27; Flow_30,False,0.831933,0.865546,0.1008,0.579832,"[ours, simulated]"
+degrade_uniform10,5,0,Flow_1; Flow_3; Flow_7; Flow_20; Flow_26,0.1111,True,False,Flow_12; Flow_24; Flow_27; Flow_30,True,0.831933,0.865546,0.1008,0.495798,"[ours, simulated]"
+degrade_numtheory50,5,0,Flow_12; Flow_21; Flow_24; Flow_27; Flow_30,0.6667,True,True,Flow_12; Flow_24; Flow_27; Flow_30,True,0.831933,0.865546,0.1008,0.470588,"[ours, simulated]"
+improve_precalc50,4,-1,Flow_1; Flow_9; Flow_21; Flow_30,0.5,True,True,Flow_1; Flow_9; Flow_21; Flow_30,True,0.890756,0.904762,2.2185,0.672269,"[ours, simulated]"
+desc_swap_w4,5,0,Flow_1; Flow_12; Flow_21; Flow_27; Flow_30,1.0,False,True,Flow_12; Flow_21; Flow_27; Flow_30,False,0.831933,0.865546,0.1008,0.579832,"[ours, simulated]"
+desc_zero,5,0,Flow_1; Flow_12; Flow_21; Flow_27; Flow_30,1.0,False,True,Flow_12; Flow_21; Flow_27; Flow_30,False,0.831933,0.865546,0.1008,0.579832,"[ours, simulated]"
+desc_random,5,0,Flow_1; Flow_12; Flow_21; Flow_27; Flow_30,1.0,False,True,Flow_12; Flow_21; Flow_27; Flow_30,False,0.831933,0.865546,0.1008,0.579832,"[ours, simulated]"
+desc_permute,5,0,Flow_1; Flow_12; Flow_21; Flow_27; Flow_30,1.0,False,True,Flow_12; Flow_21; Flow_27; Flow_30,False,0.831933,0.865546,0.1008,0.579832,"[ours, simulated]"

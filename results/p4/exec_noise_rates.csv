@@ -1,0 +1,9 @@
+benchmark,workflow,kind,n_queries,frac_cells,pairwise_disagreement,provenance
+amc,W1,fixed-graph,820,0.0427,0.02846,"[original] data, [ours] analysis"
+amc,W2,fixed-graph,820,0.0341,0.02276,"[original] data, [ours] analysis"
+amc,W3,fixed-graph,820,0.0402,0.02683,"[original] data, [ours] analysis"
+amc,W4,fixed-graph,820,0.039,0.02602,"[original] data, [ours] analysis"
+amc,W5,scoreflow,820,0.2354,0.15691,"[original] data, [ours] analysis"
+mbpp,W1,scoreflow,427,0.0867,0.05777,"[original] data, [ours] analysis"
+mbpp,W2,fixed-graph,427,0.0164,0.01093,"[original] data, [ours] analysis"
+math,ScoreFlow (pool),scoreflow,119,0.2017,0.13445,"[original] data, [ours] analysis"

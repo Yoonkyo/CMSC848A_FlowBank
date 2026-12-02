@@ -1,0 +1,6 @@
+benchmark,flowbank_acc_pct,flowbank_cost_1e3usd,source,provenance
+math,69.34,1.78,paper Table 1 (arXiv 2606.11290 HTML v1),[original]
+amc,67.94,2.49,paper Table 1 (arXiv 2606.11290 HTML v1),[original]
+mbpp,84.26,1.62,paper Table 1 (arXiv 2606.11290 HTML v1),[original]
+drop,83.49,1.06,paper Table 1 (arXiv 2606.11290 HTML v1),[original]
+math,83.74,,paper Table 2 oracle (MATH),[original]

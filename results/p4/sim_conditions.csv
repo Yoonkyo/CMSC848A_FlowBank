@@ -1,0 +1,12 @@
+condition,description,n_train_cells_changed,n_test_cells_changed,w2_train_acc,w2_test_acc,w2_test_cost,provenance
+noise_r1,"each W2 cell flipped w.p. 0.0260 (AMC fixed-graph run-to-run rate), draw 1",3,12,0.571429,0.63786,0.00296548,"[ours, simulated]"
+noise_r2,"each W2 cell flipped w.p. 0.0260 (AMC fixed-graph run-to-run rate), draw 2",6,12,0.563025,0.63786,0.00296548,"[ours, simulated]"
+noise_r3,"each W2 cell flipped w.p. 0.0260 (AMC fixed-graph run-to-run rate), draw 3",1,12,0.588235,0.646091,0.00296548,"[ours, simulated]"
+cost_down25,"W2 cost x 0.75, effects unchanged",0,0,0.579832,0.646091,0.00222411,"[ours, simulated]"
+degrade_uniform10,10% of W2's solved cells set to unsolved (uniform),10,28,0.495798,0.588477,0.00296548,"[ours, simulated]"
+degrade_numtheory50,50% of W2's solved Number Theory cells set to unsolved,13,47,0.470588,0.549383,0.00296548,"[ours, simulated]"
+improve_precalc50,50% of W2's unsolved Precalculus cells set to solved,11,31,0.672269,0.709877,0.00296548,"[ours, simulated]"
+desc_swap_w4,W2 description embedding replaced by W4's,0,0,0.579832,0.646091,0.00296548,"[ours, simulated]"
+desc_zero,W2 description embedding replaced by zeros,0,0,0.579832,0.646091,0.00296548,"[ours, simulated]"
+desc_random,W2 description embedding replaced by a random unit vector,0,0,0.579832,0.646091,0.00296548,"[ours, simulated]"
+desc_permute,all four description embeddings cyclically shifted,0,0,0.579832,0.646091,0.00296548,"[ours, simulated]"

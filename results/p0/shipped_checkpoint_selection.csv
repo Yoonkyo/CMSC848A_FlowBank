@@ -1,0 +1,5 @@
+benchmark,run,epochs,stored_result_predict,max_epoch_test_result,argmax_epoch,final_epoch_test_result,mean_last50_test_result,stored_equals_max_test,val_split_present,selector_test_acc_raw,oracle_test_acc_raw,provenance
+drop,lr3e-04_emb32_cw0.0,500,0.8349,0.8349,50,0.8191,0.8183,True,False,0.834858,0.90469,[original]
+math,lr1e-03_emb16_cw0.1,500,0.6201,0.6201,291,0.596,0.5998,True,False,0.693416,0.837449,[original]
+amc,lr1e-03_emb8_cw0.3,500,0.4632,0.4632,165,0.4312,0.4348,True,False,0.679389,0.826463,[original]
+mbpp,lr3e-04_emb64_cw0.1,600,0.7419,0.7419,0,0.7225,0.7241,True,False,0.84262,0.868035,[original]

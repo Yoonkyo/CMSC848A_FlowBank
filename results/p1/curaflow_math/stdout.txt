@@ -1,0 +1,13 @@
+[MATH] loaded 31 workflows x 119 queries
+[MATH] saved CSV -> results/p1/curaflow_math/k_coverage.csv
+[MATH] pool ceiling = 0.8655
+[MATH] saved plot -> results/p1/curaflow_math/k_coverage.png
+
+[MATH] Saturation cutoff @ ratio=0.96 (target = 0.96 x 0.8655 = 0.8309): k*=5
+  Coverage = 0.8319  (= 96.1% of pool ceiling)
+  Curated portfolio:
+    - Flow_1
+    - Flow_12
+    - Flow_21
+    - Flow_27
+    - Flow_30

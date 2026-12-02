@@ -1,0 +1,606 @@
+query_idx,split,type
+0,train,Prealgebra
+1,train,Prealgebra
+2,train,Prealgebra
+3,train,Prealgebra
+4,train,Prealgebra
+5,train,Prealgebra
+6,train,Prealgebra
+7,train,Prealgebra
+8,train,Prealgebra
+9,train,Prealgebra
+10,train,Prealgebra
+11,train,Prealgebra
+12,train,Prealgebra
+13,train,Prealgebra
+14,train,Prealgebra
+15,train,Prealgebra
+16,train,Prealgebra
+17,train,Prealgebra
+18,train,Prealgebra
+19,train,Prealgebra
+20,train,Prealgebra
+21,train,Prealgebra
+22,train,Prealgebra
+23,train,Prealgebra
+24,train,Prealgebra
+25,train,Prealgebra
+26,train,Prealgebra
+27,train,Prealgebra
+28,train,Prealgebra
+29,train,Prealgebra
+30,train,Prealgebra
+31,train,Prealgebra
+32,train,Prealgebra
+33,train,Prealgebra
+34,train,Prealgebra
+35,train,Prealgebra
+36,train,Prealgebra
+37,train,Prealgebra
+38,train,Number Theory
+39,train,Number Theory
+40,train,Number Theory
+41,train,Number Theory
+42,train,Number Theory
+43,train,Number Theory
+44,train,Number Theory
+45,train,Number Theory
+46,train,Number Theory
+47,train,Number Theory
+48,train,Number Theory
+49,train,Number Theory
+50,train,Number Theory
+51,train,Number Theory
+52,train,Number Theory
+53,train,Number Theory
+54,train,Number Theory
+55,train,Number Theory
+56,train,Number Theory
+57,train,Number Theory
+58,train,Number Theory
+59,train,Number Theory
+60,train,Number Theory
+61,train,Number Theory
+62,train,Number Theory
+63,train,Number Theory
+64,train,Number Theory
+65,train,Number Theory
+66,train,Number Theory
+67,train,Number Theory
+68,train,Precalculus
+69,train,Precalculus
+70,train,Precalculus
+71,train,Precalculus
+72,train,Precalculus
+73,train,Precalculus
+74,train,Precalculus
+75,train,Precalculus
+76,train,Precalculus
+77,train,Precalculus
+78,train,Precalculus
+79,train,Precalculus
+80,train,Precalculus
+81,train,Precalculus
+82,train,Precalculus
+83,train,Precalculus
+84,train,Precalculus
+85,train,Precalculus
+86,train,Precalculus
+87,train,Precalculus
+88,train,Precalculus
+89,train,Precalculus
+90,train,Precalculus
+91,train,Precalculus
+92,train,Precalculus
+93,train,Precalculus
+94,train,Precalculus
+95,train,Counting & Probability
+96,train,Counting & Probability
+97,train,Counting & Probability
+98,train,Counting & Probability
+99,train,Counting & Probability
+100,train,Counting & Probability
+101,train,Counting & Probability
+102,train,Counting & Probability
+103,train,Counting & Probability
+104,train,Counting & Probability
+105,train,Counting & Probability
+106,train,Counting & Probability
+107,train,Counting & Probability
+108,train,Counting & Probability
+109,train,Counting & Probability
+110,train,Counting & Probability
+111,train,Counting & Probability
+112,train,Counting & Probability
+113,train,Counting & Probability
+114,train,Counting & Probability
+115,train,Counting & Probability
+116,train,Counting & Probability
+117,train,Counting & Probability
+118,train,Counting & Probability
+119,test,Prealgebra
+120,test,Prealgebra
+121,test,Prealgebra
+122,test,Prealgebra
+123,test,Prealgebra
+124,test,Prealgebra
+125,test,Prealgebra
+126,test,Prealgebra
+127,test,Prealgebra
+128,test,Prealgebra
+129,test,Prealgebra
+130,test,Prealgebra
+131,test,Prealgebra
+132,test,Prealgebra
+133,test,Prealgebra
+134,test,Prealgebra
+135,test,Prealgebra
+136,test,Prealgebra
+137,test,Prealgebra
+138,test,Prealgebra
+139,test,Prealgebra
+140,test,Prealgebra
+141,test,Prealgebra
+142,test,Prealgebra
+143,test,Prealgebra
+144,test,Prealgebra
+145,test,Prealgebra
+146,test,Prealgebra
+147,test,Prealgebra
+148,test,Prealgebra
+149,test,Prealgebra
+150,test,Prealgebra
+151,test,Prealgebra
+152,test,Prealgebra
+153,test,Prealgebra
+154,test,Prealgebra
+155,test,Prealgebra
+156,test,Prealgebra
+157,test,Prealgebra
+158,test,Prealgebra
+159,test,Prealgebra
+160,test,Prealgebra
+161,test,Prealgebra
+162,test,Prealgebra
+163,test,Prealgebra
+164,test,Prealgebra
+165,test,Prealgebra
+166,test,Prealgebra
+167,test,Prealgebra
+168,test,Prealgebra
+169,test,Prealgebra
+170,test,Prealgebra
+171,test,Prealgebra
+172,test,Prealgebra
+173,test,Prealgebra
+174,test,Prealgebra
+175,test,Prealgebra
+176,test,Prealgebra
+177,test,Prealgebra
+178,test,Prealgebra
+179,test,Prealgebra
+180,test,Prealgebra
+181,test,Prealgebra
+182,test,Prealgebra
+183,test,Prealgebra
+184,test,Prealgebra
+185,test,Prealgebra
+186,test,Prealgebra
+187,test,Prealgebra
+188,test,Prealgebra
+189,test,Prealgebra
+190,test,Prealgebra
+191,test,Prealgebra
+192,test,Prealgebra
+193,test,Prealgebra
+194,test,Prealgebra
+195,test,Prealgebra
+196,test,Prealgebra
+197,test,Prealgebra
+198,test,Prealgebra
+199,test,Prealgebra
+200,test,Prealgebra
+201,test,Prealgebra
+202,test,Prealgebra
+203,test,Prealgebra
+204,test,Prealgebra
+205,test,Prealgebra
+206,test,Prealgebra
+207,test,Prealgebra
+208,test,Prealgebra
+209,test,Prealgebra
+210,test,Prealgebra
+211,test,Prealgebra
+212,test,Prealgebra
+213,test,Prealgebra
+214,test,Prealgebra
+215,test,Prealgebra
+216,test,Prealgebra
+217,test,Prealgebra
+218,test,Prealgebra
+219,test,Prealgebra
+220,test,Prealgebra
+221,test,Prealgebra
+222,test,Prealgebra
+223,test,Prealgebra
+224,test,Prealgebra
+225,test,Prealgebra
+226,test,Prealgebra
+227,test,Prealgebra
+228,test,Prealgebra
+229,test,Prealgebra
+230,test,Prealgebra
+231,test,Prealgebra
+232,test,Prealgebra
+233,test,Prealgebra
+234,test,Prealgebra
+235,test,Prealgebra
+236,test,Prealgebra
+237,test,Prealgebra
+238,test,Prealgebra
+239,test,Prealgebra
+240,test,Prealgebra
+241,test,Prealgebra
+242,test,Prealgebra
+243,test,Prealgebra
+244,test,Prealgebra
+245,test,Prealgebra
+246,test,Prealgebra
+247,test,Prealgebra
+248,test,Prealgebra
+249,test,Prealgebra
+250,test,Prealgebra
+251,test,Prealgebra
+252,test,Prealgebra
+253,test,Prealgebra
+254,test,Prealgebra
+255,test,Prealgebra
+256,test,Prealgebra
+257,test,Prealgebra
+258,test,Prealgebra
+259,test,Prealgebra
+260,test,Prealgebra
+261,test,Prealgebra
+262,test,Prealgebra
+263,test,Prealgebra
+264,test,Prealgebra
+265,test,Prealgebra
+266,test,Prealgebra
+267,test,Prealgebra
+268,test,Prealgebra
+269,test,Prealgebra
+270,test,Prealgebra
+271,test,Prealgebra
+272,test,Prealgebra
+273,test,Prealgebra
+274,test,Number Theory
+275,test,Number Theory
+276,test,Number Theory
+277,test,Number Theory
+278,test,Number Theory
+279,test,Number Theory
+280,test,Number Theory
+281,test,Number Theory
+282,test,Number Theory
+283,test,Number Theory
+284,test,Number Theory
+285,test,Number Theory
+286,test,Number Theory
+287,test,Number Theory
+288,test,Number Theory
+289,test,Number Theory
+290,test,Number Theory
+291,test,Number Theory
+292,test,Number Theory
+293,test,Number Theory
+294,test,Number Theory
+295,test,Number Theory
+296,test,Number Theory
+297,test,Number Theory
+298,test,Number Theory
+299,test,Number Theory
+300,test,Number Theory
+301,test,Number Theory
+302,test,Number Theory
+303,test,Number Theory
+304,test,Number Theory
+305,test,Number Theory
+306,test,Number Theory
+307,test,Number Theory
+308,test,Number Theory
+309,test,Number Theory
+310,test,Number Theory
+311,test,Number Theory
+312,test,Number Theory
+313,test,Number Theory
+314,test,Number Theory
+315,test,Number Theory
+316,test,Number Theory
+317,test,Number Theory
+318,test,Number Theory
+319,test,Number Theory
+320,test,Number Theory
+321,test,Number Theory
+322,test,Number Theory
+323,test,Number Theory
+324,test,Number Theory
+325,test,Number Theory
+326,test,Number Theory
+327,test,Number Theory
+328,test,Number Theory
+329,test,Number Theory
+330,test,Number Theory
+331,test,Number Theory
+332,test,Number Theory
+333,test,Number Theory
+334,test,Number Theory
+335,test,Number Theory
+336,test,Number Theory
+337,test,Number Theory
+338,test,Number Theory
+339,test,Number Theory
+340,test,Number Theory
+341,test,Number Theory
+342,test,Number Theory
+343,test,Number Theory
+344,test,Number Theory
+345,test,Number Theory
+346,test,Number Theory
+347,test,Number Theory
+348,test,Number Theory
+349,test,Number Theory
+350,test,Number Theory
+351,test,Number Theory
+352,test,Number Theory
+353,test,Number Theory
+354,test,Number Theory
+355,test,Number Theory
+356,test,Number Theory
+357,test,Number Theory
+358,test,Number Theory
+359,test,Number Theory
+360,test,Number Theory
+361,test,Number Theory
+362,test,Number Theory
+363,test,Number Theory
+364,test,Number Theory
+365,test,Number Theory
+366,test,Number Theory
+367,test,Number Theory
+368,test,Number Theory
+369,test,Number Theory
+370,test,Number Theory
+371,test,Number Theory
+372,test,Number Theory
+373,test,Number Theory
+374,test,Number Theory
+375,test,Number Theory
+376,test,Number Theory
+377,test,Number Theory
+378,test,Number Theory
+379,test,Number Theory
+380,test,Number Theory
+381,test,Number Theory
+382,test,Number Theory
+383,test,Number Theory
+384,test,Number Theory
+385,test,Number Theory
+386,test,Number Theory
+387,test,Number Theory
+388,test,Number Theory
+389,test,Number Theory
+390,test,Number Theory
+391,test,Number Theory
+392,test,Number Theory
+393,test,Number Theory
+394,test,Number Theory
+395,test,Number Theory
+396,test,Number Theory
+397,test,Number Theory
+398,test,Precalculus
+399,test,Precalculus
+400,test,Precalculus
+401,test,Precalculus
+402,test,Precalculus
+403,test,Precalculus
+404,test,Precalculus
+405,test,Precalculus
+406,test,Precalculus
+407,test,Precalculus
+408,test,Precalculus
+409,test,Precalculus
+410,test,Precalculus
+411,test,Precalculus
+412,test,Precalculus
+413,test,Precalculus
+414,test,Precalculus
+415,test,Precalculus
+416,test,Precalculus
+417,test,Precalculus
+418,test,Precalculus
+419,test,Precalculus
+420,test,Precalculus
+421,test,Precalculus
+422,test,Precalculus
+423,test,Precalculus
+424,test,Precalculus
+425,test,Precalculus
+426,test,Precalculus
+427,test,Precalculus
+428,test,Precalculus
+429,test,Precalculus
+430,test,Precalculus
+431,test,Precalculus
+432,test,Precalculus
+433,test,Precalculus
+434,test,Precalculus
+435,test,Precalculus
+436,test,Precalculus
+437,test,Precalculus
+438,test,Precalculus
+439,test,Precalculus
+440,test,Precalculus
+441,test,Precalculus
+442,test,Precalculus
+443,test,Precalculus
+444,test,Precalculus
+445,test,Precalculus
+446,test,Precalculus
+447,test,Precalculus
+448,test,Precalculus
+449,test,Precalculus
+450,test,Precalculus
+451,test,Precalculus
+452,test,Precalculus
+453,test,Precalculus
+454,test,Precalculus
+455,test,Precalculus
+456,test,Precalculus
+457,test,Precalculus
+458,test,Precalculus
+459,test,Precalculus
+460,test,Precalculus
+461,test,Precalculus
+462,test,Precalculus
+463,test,Precalculus
+464,test,Precalculus
+465,test,Precalculus
+466,test,Precalculus
+467,test,Precalculus
+468,test,Precalculus
+469,test,Precalculus
+470,test,Precalculus
+471,test,Precalculus
+472,test,Precalculus
+473,test,Precalculus
+474,test,Precalculus
+475,test,Precalculus
+476,test,Precalculus
+477,test,Precalculus
+478,test,Precalculus
+479,test,Precalculus
+480,test,Precalculus
+481,test,Precalculus
+482,test,Precalculus
+483,test,Precalculus
+484,test,Precalculus
+485,test,Precalculus
+486,test,Precalculus
+487,test,Precalculus
+488,test,Precalculus
+489,test,Precalculus
+490,test,Precalculus
+491,test,Precalculus
+492,test,Precalculus
+493,test,Precalculus
+494,test,Precalculus
+495,test,Precalculus
+496,test,Precalculus
+497,test,Precalculus
+498,test,Precalculus
+499,test,Precalculus
+500,test,Precalculus
+501,test,Precalculus
+502,test,Precalculus
+503,test,Precalculus
+504,test,Precalculus
+505,test,Precalculus
+506,test,Counting & Probability
+507,test,Counting & Probability
+508,test,Counting & Probability
+509,test,Counting & Probability
+510,test,Counting & Probability
+511,test,Counting & Probability
+512,test,Counting & Probability
+513,test,Counting & Probability
+514,test,Counting & Probability
+515,test,Counting & Probability
+516,test,Counting & Probability
+517,test,Counting & Probability
+518,test,Counting & Probability
+519,test,Counting & Probability
+520,test,Counting & Probability
+521,test,Counting & Probability
+522,test,Counting & Probability
+523,test,Counting & Probability
+524,test,Counting & Probability
+525,test,Counting & Probability
+526,test,Counting & Probability
+527,test,Counting & Probability
+528,test,Counting & Probability
+529,test,Counting & Probability
+530,test,Counting & Probability
+531,test,Counting & Probability
+532,test,Counting & Probability
+533,test,Counting & Probability
+534,test,Counting & Probability
+535,test,Counting & Probability
+536,test,Counting & Probability
+537,test,Counting & Probability
+538,test,Counting & Probability
+539,test,Counting & Probability
+540,test,Counting & Probability
+541,test,Counting & Probability
+542,test,Counting & Probability
+543,test,Counting & Probability
+544,test,Counting & Probability
+545,test,Counting & Probability
+546,test,Counting & Probability
+547,test,Counting & Probability
+548,test,Counting & Probability
+549,test,Counting & Probability
+550,test,Counting & Probability
+551,test,Counting & Probability
+552,test,Counting & Probability
+553,test,Counting & Probability
+554,test,Counting & Probability
+555,test,Counting & Probability
+556,test,Counting & Probability
+557,test,Counting & Probability
+558,test,Counting & Probability
+559,test,Counting & Probability
+560,test,Counting & Probability
+561,test,Counting & Probability
+562,test,Counting & Probability
+563,test,Counting & Probability
+564,test,Counting & Probability
+565,test,Counting & Probability
+566,test,Counting & Probability
+567,test,Counting & Probability
+568,test,Counting & Probability
+569,test,Counting & Probability
+570,test,Counting & Probability
+571,test,Counting & Probability
+572,test,Counting & Probability
+573,test,Counting & Probability
+574,test,Counting & Probability
+575,test,Counting & Probability
+576,test,Counting & Probability
+577,test,Counting & Probability
+578,test,Counting & Probability
+579,test,Counting & Probability
+580,test,Counting & Probability
+581,test,Counting & Probability
+582,test,Counting & Probability
+583,test,Counting & Probability
+584,test,Counting & Probability
+585,test,Counting & Probability
+586,test,Counting & Probability
+587,test,Counting & Probability
+588,test,Counting & Probability
+589,test,Counting & Probability
+590,test,Counting & Probability
+591,test,Counting & Probability
+592,test,Counting & Probability
+593,test,Counting & Probability
+594,test,Counting & Probability
+595,test,Counting & Probability
+596,test,Counting & Probability
+597,test,Counting & Probability
+598,test,Counting & Probability
+599,test,Counting & Probability
+600,test,Counting & Probability
+601,test,Counting & Probability
+602,test,Counting & Probability
+603,test,Counting & Probability
+604,test,Counting & Probability

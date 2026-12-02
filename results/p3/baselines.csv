@@ -1,0 +1,9 @@
+baseline,test_acc,provenance,test_cost
+oracle (per-query best of 4),0.837449,[original],
+best single by train acc (W4; ties -> cheaper),0.639918,[ours],
+uniform random routing (expected),0.62963,[ours],
+always W1,0.615226,[original],0.00257047
+always W2,0.646091,[original],0.00296548
+always W3,0.617284,[original],0.00110773
+always W4,0.639918,[original],0.00148996
+shipped selector (paper Table 1),0.693416,[original],

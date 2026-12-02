@@ -1,0 +1,9 @@
+split,type,n,provenance
+test,Counting & Probability,99,[original]
+test,Number Theory,124,[original]
+test,Prealgebra,155,[original]
+test,Precalculus,108,[original]
+train,Counting & Probability,24,[original]
+train,Number Theory,30,[original]
+train,Prealgebra,38,[original]
+train,Precalculus,27,[original]

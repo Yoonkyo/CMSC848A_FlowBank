@@ -1,0 +1,13 @@
+group,type,share_of_flips,base_rate,ratio,provenance
+k* changes,Counting & Probability,0.2941,0.2017,1.458,[ours]
+k* changes,Number Theory,0.0,0.2521,0.0,[ours]
+k* changes,Prealgebra,0.1765,0.3193,0.553,[ours]
+k* changes,Precalculus,0.5294,0.2269,2.333,[ours]
+"members change, same k*",Counting & Probability,0.2021,0.2017,1.002,[ours]
+"members change, same k*",Number Theory,0.2523,0.2521,1.001,[ours]
+"members change, same k*",Prealgebra,0.2682,0.3193,0.84,[ours]
+"members change, same k*",Precalculus,0.2774,0.2269,1.223,[ours]
+no change,Counting & Probability,0.1894,0.2017,0.939,[ours]
+no change,Number Theory,0.2851,0.2521,1.131,[ours]
+no change,Prealgebra,0.353,0.3193,1.105,[ours]
+no change,Precalculus,0.1725,0.2269,0.76,[ours]
